@@ -1,17 +1,20 @@
 <!DOCTYPE html>
+{% load static %}
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'first_app/css/first.css' %}">
 </head>
 <body>
     <h1>We are inside app</h1>
     <h1>Author name:{{author}}</h1>
-    {% if age >= 18 %}
+    <img src="{% static 'first_app/images/Delulu_Man.png' %}" alt="Delulu Person">
+    {% comment %} {% if age >= 18 %}
     <p>Eligible</p>
     {% else %}
     <p>Not Eligible</p>
-    {% endif %}
+    {% endif %} {% endcomment %}
 </body>
 </html>
